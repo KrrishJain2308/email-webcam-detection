@@ -6,6 +6,7 @@ app_pass = "ccyg yhak hsek abou"
 sender = "krrishjain2308@gmail.com"
 receiver = "krrishjain2308@gmail.com"
 def send_email(image_path):
+    print("send_email started")
     email_message = EmailMessage()
     email_message["Subject"] = "We have a guest!"
     email_message.set_content("I just saw a guest!")
@@ -23,6 +24,7 @@ def send_email(image_path):
     gmail.login(sender,app_pass)
     gmail.sendmail(sender,receiver,email_message.as_string())
     gmail.quit()
+    print("send_email ended")
 
 
 
